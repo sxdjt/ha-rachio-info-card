@@ -3,7 +3,17 @@
 All notable changes to this project will be documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
-and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
+and this project uses CalVer versioning (`YYYY.M.D`) from 2026.12.9 onwards (earlier releases used Semantic Versioning).
+
+## [Unreleased]
+
+## [2026.12.9] - 2026-12-09
+
+### Changed
+- Switched to CalVer versioning (`YYYY.M.D`).
+
+### Removed
+- HACS support: `hacs.json`, the HACS validation workflow and the HACS install instructions. Install manually as described in the README.
 
 ## [1.2.0] - 2026-05-29
 

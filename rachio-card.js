@@ -1,5 +1,5 @@
 /**
- * Rachio Card - v1.2.0
+ * Rachio Card - 2026.12.9
  * Home Assistant Lovelace card for Rachio irrigation controllers.
  * Displays zone status, schedules, and watering history via the Rachio REST API.
  * https://github.com/sxdjt/ha-rachio-card
@@ -1553,7 +1553,7 @@ class RachioCard extends HTMLElement {
 customElements.define('rachio-card', RachioCard);
 
 console.info(
-  '%c RACHIO-CARD %c v1.2.0 ',
+  '%c RACHIO-CARD %c 2026.12.9 ',
   'color: black; background: #F2720C; font-weight: 600;',
   'color: black; background: #00a5c9; font-weight: 600;'
 );
